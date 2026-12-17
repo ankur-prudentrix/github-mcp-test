@@ -9,6 +9,7 @@ document.getElementById("greetBtn").addEventListener("click", () => {
 document.getElementById("countBtn").addEventListener("click", () => {
   count++;
   countEl.textContent = count;
+  document.title = `Clicks: ${count} | Prudentix`;
   message.textContent = `You clicked ${count} time${count === 1 ? "" : "s"}.`;
 });
 

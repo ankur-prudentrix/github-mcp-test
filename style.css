@@ -81,3 +81,5 @@ button.login {
 button.login:hover {
   background: #15803d;
 }
+
+button:focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }

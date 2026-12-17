@@ -3,7 +3,8 @@ const countEl = document.getElementById("count");
 let count = 0;
 
 document.getElementById("greetBtn").addEventListener("click", () => {
-  message.textContent = "Hello from Prudentix! 👋";
+  const username = "Ankur";
+  message.textContent = `Hello, ${username}! Welcome to Prudentix.`;
 });
 
 document.getElementById("countBtn").addEventListener("click", () => {

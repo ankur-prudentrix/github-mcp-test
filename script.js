@@ -34,5 +34,7 @@ document.getElementById("resetBtn").addEventListener("click", () => {
   count = 0;
   countEl.textContent = count;
   document.body.classList.remove("dark");
+  loggedIn = false;
+  loginBtn.textContent = "Login";
   message.textContent = "Click a button to get started.";
 });
